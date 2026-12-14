@@ -1,0 +1,13 @@
+{
+  "name": "memoring",
+  "version": "1.0.0",
+  "description": "Search the meetings, conversations and voice memos recorded with your MemoRing ring: transcripts, summaries, follow-ups and saved memories. Read-only. Sign in with your MemoMind account.",
+  "author": {
+    "name": "DADAO, INC.",
+    "email": "ldf@memoring.ai"
+  },
+  "homepage": "https://www.memoring.ai/en/connect-ai/",
+  "license": "MIT",
+  "keywords": ["recordings", "meetings", "transcripts", "voice-memos", "memory", "notes", "mcp"],
+  "logo": "assets/logo.png"
+}
